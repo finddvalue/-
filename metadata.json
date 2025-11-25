@@ -1,0 +1,5 @@
+{
+  "name": "Display Doctor AI",
+  "description": "An intelligent troubleshooting assistant to help diagnose why content, videos, or websites might not be displaying correctly on your computer.",
+  "requestFramePermissions": []
+}
